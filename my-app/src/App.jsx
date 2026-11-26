@@ -59,12 +59,15 @@ function App() {
 };
 
   return (
-    <div>
-      <h1>Plate Expectations</h1>
-      <button onClick={loadMeals}>What are we eating?</button>
+    <div><center>
+      <h1>Family Reunion Brunch</h1>
+      <button onClick={loadMeals}>what are we eating? full list! </button>
       {meals.map((meal) => (
         <MealCard key={meal.id} meal={meal} onRemove={removeMeal} />
       ))}
+      </center>
+<br></br>
+<br></br>
 
       <br></br>
       <br></br>
